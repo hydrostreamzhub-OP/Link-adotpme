@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hydrostreamzhub-OP/Adopt-Me/refs/heads/main/UpdateLua"))()
